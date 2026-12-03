@@ -54,7 +54,7 @@
                 </td>
                 <td class="px-5 py-4 text-right">
                     <a href="{{ route('admin.meja.qr', $m) }}"
-                        class="text-xs font-semibold text-amber-600 hover:text-amber-800 mr-3 transition">🔲 QR</a>
+                        class="text-xs font-semibold text-amber-600 hover:text-amber-800 mr-3 transition">QR</a>
                     <a href="{{ route('menu.show', $m->barcode) }}" target="_blank"
                         class="text-xs font-semibold text-gray-400 hover:text-gray-600 transition">Menu ↗</a>
                 </td>

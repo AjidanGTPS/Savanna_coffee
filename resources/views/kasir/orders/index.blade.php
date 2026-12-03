@@ -6,7 +6,6 @@
 @section('content')
     @if($orders->isEmpty())
         <div class="bg-white rounded-xl border p-10 text-center text-gray-400">
-            <p class="text-4xl mb-3">📋</p>
             <p class="text-lg font-medium">Tidak ada order aktif</p>
         </div>
     @else

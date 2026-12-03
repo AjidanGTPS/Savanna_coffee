@@ -47,7 +47,6 @@
             @empty
             <tr>
                 <td colspan="7" class="px-5 py-16 text-center">
-                    <p class="text-4xl mb-3">🗒</p>
                     <p class="text-gray-400">Belum ada transaksi.</p>
                 </td>
             </tr>

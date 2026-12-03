@@ -58,7 +58,7 @@
 
 {{-- Per-day chart --}}
 <div class="bg-white rounded-2xl shadow-sm p-5 border border-gray-100">
-    <h3 class="font-bold text-gray-800 mb-4">📅 Pendapatan per Hari</h3>
+    <h3 class="font-bold text-gray-800 mb-4">Pendapatan per Hari</h3>
     @forelse($per_hari as $row)
     @php $pct = $total_pendapatan > 0 ? ($row->pendapatan / $total_pendapatan * 100) : 0; @endphp
     <div class="mb-3">
@@ -74,7 +74,6 @@
     </div>
     @empty
     <div class="text-center py-12">
-        <p class="text-4xl mb-3">📭</p>
         <p class="text-gray-400">Belum ada data untuk periode ini.</p>
     </div>
     @endforelse

@@ -81,7 +81,7 @@
             <div class="flex gap-3">
                 @if($order->status !== 'paid')
                     <a href="{{ route('kasir.payment.show', $order) }}" class="flex-1 bg-green-600 hover:bg-green-700 text-white text-center py-3 rounded-xl font-semibold">
-                        💳 Proses Pembayaran
+                        Proses Pembayaran
                     </a>
                 @endif
                 <form method="POST" action="{{ route('kasir.orders.update-status', $order) }}" class="flex-1">
@@ -89,13 +89,13 @@
                     <input type="hidden" name="status" value="cancelled">
                     <button type="submit" onclick="return confirm('Batalkan order ini?')"
                         class="w-full bg-red-100 hover:bg-red-200 text-red-700 py-3 rounded-xl font-semibold">
-                        ❌ Batalkan Order
+                        Batalkan Order
                     </button>
                 </form>
             </div>
         @elseif($order->status === 'paid')
             <a href="{{ route('kasir.payment.receipt', $order) }}" class="block text-center bg-gray-100 hover:bg-gray-200 text-gray-700 py-3 rounded-xl font-semibold">
-                🧾 Lihat Struk
+                Lihat Struk
             </a>
         @endif
     </div>

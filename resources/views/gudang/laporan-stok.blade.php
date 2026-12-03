@@ -24,7 +24,6 @@
 @if($habis->count() || $kritis->count())
 <div class="mb-6 p-5 rounded-2xl border-2 border-red-300 bg-red-50">
     <div class="flex items-center gap-2 mb-3">
-        <span class="text-2xl">🚨</span>
         <h3 class="font-bold text-red-700">Perlu Tindakan Segera</h3>
     </div>
     <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -74,7 +73,7 @@
     {{-- Tabel status semua bahan --}}
     <div class="bg-white rounded-2xl shadow-sm overflow-hidden">
         <div class="px-5 py-4 border-b border-gray-100 font-bold text-gray-800 flex items-center gap-2">
-            <span>📦</span> Kondisi Stok Semua Bahan
+            Kondisi Stok Semua Bahan
         </div>
         <div class="divide-y divide-gray-50">
             @foreach($bahan as $item)
@@ -111,7 +110,7 @@
     {{-- Riwayat transaksi --}}
     <div class="bg-white rounded-2xl shadow-sm overflow-hidden">
         <div class="px-5 py-4 border-b border-gray-100 font-bold text-gray-800 flex items-center gap-2">
-            <span>📋</span> Riwayat Transaksi (50 Terakhir)
+            Riwayat Transaksi (50 Terakhir)
         </div>
         <div class="overflow-y-auto max-h-[480px] divide-y divide-gray-50">
             @forelse($riwayat as $tx)
@@ -144,7 +143,6 @@
             </div>
             @empty
             <div class="text-center py-12 text-gray-400">
-                <div class="text-4xl mb-2">📋</div>
                 <p class="text-sm">Belum ada transaksi stok</p>
             </div>
             @endforelse

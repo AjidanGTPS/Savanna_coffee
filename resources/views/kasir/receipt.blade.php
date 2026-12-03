@@ -7,7 +7,7 @@
     <div class="max-w-sm mx-auto">
         <div class="bg-white rounded-xl border p-6 font-mono text-sm" id="receipt">
             <div class="text-center mb-4">
-                <h2 class="text-lg font-bold">☕ SAVANA Coffee</h2>
+                <h2 class="text-lg font-bold">SAVANA Coffee</h2>
                 <p class="text-xs text-gray-500">Jl. Contoh No. 1, Jakarta</p>
                 <p class="text-xs text-gray-500">Telp: (021) 000-0000</p>
             </div>
@@ -79,10 +79,10 @@
 
         <div class="mt-4 flex gap-3">
             <button onclick="window.print()" class="flex-1 bg-gray-800 hover:bg-gray-900 text-white py-3 rounded-xl font-semibold">
-                🖨️ Cetak Struk
+                Cetak Struk
             </button>
             <a href="{{ route('dashboard') }}" class="flex-1 bg-amber-600 hover:bg-amber-700 text-white text-center py-3 rounded-xl font-semibold">
-                🏠 Dashboard
+                Dashboard
             </a>
         </div>
     </div>

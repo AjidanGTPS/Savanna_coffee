@@ -12,9 +12,7 @@
 
     {{-- Bill summary --}}
     <div class="bg-white rounded-2xl shadow-sm p-6 mb-5 border border-gray-100">
-        <h3 class="font-bold text-gray-800 text-base mb-4 flex items-center gap-2">
-            <span class="w-7 h-7 rounded-lg flex items-center justify-center text-white text-sm"
-                style="background:linear-gradient(135deg,#d97706,#ea580c)">📋</span>
+        <h3 class="font-bold text-gray-800 text-base mb-4">
             Ringkasan Tagihan
         </h3>
         <div class="space-y-2.5 text-sm">
@@ -56,13 +54,11 @@
             <button type="button" id="btn-tunai" onclick="pilihMetode('tunai')"
                 class="metode-btn border-2 rounded-xl p-4 text-center transition select-none"
                 style="border-color:#d97706;background:#fffbeb">
-                <span class="text-3xl block mb-1.5">💵</span>
                 <span class="text-sm font-bold text-amber-700">Tunai</span>
             </button>
             <button type="button" id="btn-qris" onclick="pilihMetode('qris')"
                 class="metode-btn border-2 rounded-xl p-4 text-center transition select-none"
                 style="border-color:#e5e7eb;background:#fff">
-                <span class="text-3xl block mb-1.5">📱</span>
                 <span class="text-sm font-bold text-gray-600">QRIS</span>
             </button>
         </div>
@@ -122,7 +118,7 @@
         <button type="submit"
             class="w-full font-bold text-white py-4 rounded-xl text-base transition active:scale-[.98]"
             style="background:linear-gradient(135deg,#059669,#047857)">
-            ✅ Konfirmasi Pembayaran Tunai
+            Konfirmasi Pembayaran Tunai
         </button>
     </form>
 
@@ -177,7 +173,7 @@
                         class="w-full mt-4 font-bold text-white py-4 rounded-xl text-base transition active:scale-[.98] disabled:opacity-40"
                         style="background:linear-gradient(135deg,#6366f1,#4f46e5)"
                         disabled>
-                        ✅ Konfirmasi Pembayaran QRIS
+                        Konfirmasi Pembayaran QRIS
                     </button>
                 </form>
             </div>
@@ -185,7 +181,7 @@
             {{-- Manual confirm note --}}
             <div class="p-3 bg-indigo-50 rounded-xl border border-indigo-100">
                 <p class="text-xs text-indigo-600 text-center">
-                    💡 Jika menggunakan QRIS statis, scan QR merchant di atas dengan aplikasi bank pelanggan,
+                    Jika menggunakan QRIS statis, scan QR merchant di atas dengan aplikasi bank pelanggan,
                     lalu masukkan nomor referensi transaksi dari notifikasi bank di kolom scanner.
                 </p>
             </div>

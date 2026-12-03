@@ -28,7 +28,7 @@
                 </div>
                 <div class="flex flex-col gap-2 items-end">
                     <a href="{{ route('manajer.tables.qr', $table) }}" class="text-xs bg-amber-100 hover:bg-amber-200 text-amber-700 px-3 py-1.5 rounded-lg">
-                        📱 QR Code
+                        QR Code
                     </a>
                     <form method="POST" action="{{ route('manajer.tables.toggle', $table) }}">
                         @csrf

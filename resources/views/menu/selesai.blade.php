@@ -88,7 +88,6 @@
                 </div>
                 <div class="w-0.5 h-6 bg-gray-200"></div>
                 <div class="w-8 h-8 rounded-full flex items-center justify-center text-sm bg-gray-100">
-                    <span class="text-gray-400">🛎</span>
                 </div>
             </div>
             <div class="flex flex-col gap-4">
@@ -112,10 +111,10 @@
     <a href="/menu/{{ $meja->barcode }}"
         class="block w-full text-center py-4 rounded-2xl font-bold text-white text-base shadow-lg transition active:scale-[.98]"
         style="background:linear-gradient(135deg,#d97706,#ea580c)">
-        ☕ Lihat Menu / Tambah Pesanan
+        Lihat Menu / Tambah Pesanan
     </a>
 
-    <p class="text-center text-xs text-gray-400 mt-4">Terima kasih telah berkunjung ke SAVANA Coffee! ✨</p>
+    <p class="text-center text-xs text-gray-400 mt-4">Terima kasih telah berkunjung ke SAVANA Coffee!</p>
 </div>
 
 </body>

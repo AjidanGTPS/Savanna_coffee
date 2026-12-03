@@ -37,7 +37,6 @@
 {{-- Alert jika ada stok kritis --}}
 @if($ringkasan['habis'] > 0 || $ringkasan['kritis'] > 0)
 <div class="mb-6 p-4 rounded-2xl border border-red-200 bg-red-50 flex items-start gap-3">
-    <span class="text-2xl">🚨</span>
     <div>
         <p class="font-semibold text-red-700 text-sm">Perhatian!</p>
         <p class="text-red-600 text-sm mt-0.5">
@@ -120,7 +119,6 @@
             @empty
             <tr>
                 <td colspan="7" class="text-center py-16 text-gray-400">
-                    <div class="text-4xl mb-3">📦</div>
                     <p class="font-medium">Belum ada bahan baku</p>
                     <p class="text-sm mt-1">Tambahkan bahan baku pertama untuk mulai memantau stok</p>
                 </td>

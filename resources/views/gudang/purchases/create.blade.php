@@ -40,7 +40,7 @@
                     <label class="block text-sm font-medium text-gray-700 mb-1">Catatan</label>
                     <textarea name="notes" rows="2" class="w-full border rounded-lg px-3 py-2 focus:ring-2 focus:ring-amber-500">{{ old('notes') }}</textarea>
                 </div>
-                <p class="text-xs text-blue-600 bg-blue-50 p-3 rounded-lg">ℹ️ Stok bahan baku akan otomatis bertambah setelah pembelian dicatat.</p>
+                <p class="text-xs text-blue-600 bg-blue-50 p-3 rounded-lg">Stok bahan baku akan otomatis bertambah setelah pembelian dicatat.</p>
                 <div class="flex gap-3">
                     <button type="submit" class="flex-1 bg-amber-600 hover:bg-amber-700 text-white font-semibold py-2.5 rounded-lg">Simpan</button>
                     <a href="{{ route('gudang.purchases.index') }}" class="flex-1 text-center bg-gray-100 hover:bg-gray-200 text-gray-700 font-semibold py-2.5 rounded-lg">Batal</a>

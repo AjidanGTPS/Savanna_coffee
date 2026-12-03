@@ -8,7 +8,7 @@
 <a href="{{ route('kasir.bayar.show', $sesi) }}"
     class="flex items-center gap-2 text-white text-sm font-bold px-5 py-2.5 rounded-xl transition active:scale-95"
     style="background:linear-gradient(135deg,#059669,#047857)">
-    💳 Proses Pembayaran
+    Proses Pembayaran
 </a>
 @endif
 @endsection
@@ -107,7 +107,7 @@
 
             @if($p->catatan)
             <div class="bg-amber-50 border border-amber-100 rounded-xl px-3 py-2 text-xs text-gray-600">
-                📝 {{ $p->catatan }}
+                {{ $p->catatan }}
             </div>
             @endif
         </div>

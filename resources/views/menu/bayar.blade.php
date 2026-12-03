@@ -23,8 +23,8 @@
         <div>
             <p class="text-xs text-amber-400 font-semibold">SAVANA Coffee · {{ $meja->nama }}</p>
             <h1 class="font-extrabold text-white text-base">
-                @if($metode === 'qris') 📱 Pembayaran QRIS
-                @else 💵 Bayar di Kasir
+                @if($metode === 'qris') Pembayaran QRIS
+                @else Bayar di Kasir
                 @endif
             </h1>
         </div>
@@ -79,7 +79,7 @@
         <button id="btn-sudah-bayar" onclick="konfirmasiQris()"
             class="w-full py-4 rounded-2xl font-extrabold text-white text-base transition active:scale-[.98] shadow-lg"
             style="background:linear-gradient(135deg,#059669,#047857)">
-            ✅ Saya Sudah Bayar
+            Saya Sudah Bayar
         </button>
 
         <p class="text-xs text-gray-400 text-center">
@@ -123,7 +123,7 @@
         </div>
 
         <div class="p-3 bg-amber-50 rounded-xl border border-amber-200 text-xs text-amber-700 text-center">
-            💡 Pergi ke kasir terdekat dan tunjukkan QR di atas. Halaman ini akan otomatis update setelah kasir mengkonfirmasi.
+            Pergi ke kasir terdekat dan tunjukkan QR di atas. Halaman ini akan otomatis update setelah kasir mengkonfirmasi.
         </div>
     </div>
     @endif
@@ -154,12 +154,12 @@ async function konfirmasiQris() {
             window.location.href = data.redirect;
         } else {
             btn.disabled = false;
-            btn.textContent = '✅ Saya Sudah Bayar';
+            btn.textContent = 'Saya Sudah Bayar';
             alert(data.message || 'Gagal memverifikasi. Coba lagi.');
         }
     } catch (e) {
         btn.disabled = false;
-        btn.textContent = '✅ Saya Sudah Bayar';
+        btn.textContent = 'Saya Sudah Bayar';
         alert('Gagal menghubungi server. Coba lagi.');
     }
 }

@@ -62,7 +62,6 @@
             @empty
             <tr>
                 <td colspan="6" class="px-5 py-16 text-center">
-                    <p class="text-4xl mb-3">📭</p>
                     <p class="text-gray-400">Tidak ada data untuk periode ini.</p>
                 </td>
             </tr>

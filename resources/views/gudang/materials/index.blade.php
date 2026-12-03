@@ -32,9 +32,9 @@
                         <td class="px-4 py-3 text-right text-gray-500">{{ $material->minimum_stock }} {{ $material->unit }}</td>
                         <td class="px-4 py-3">
                             @if($material->isLowStock())
-                                <span class="text-xs bg-red-100 text-red-700 px-2 py-1 rounded-full">⚠️ Kritis</span>
+                                <span class="text-xs bg-red-100 text-red-700 px-2 py-1 rounded-full">Kritis</span>
                             @else
-                                <span class="text-xs bg-green-100 text-green-700 px-2 py-1 rounded-full">✅ Aman</span>
+                                <span class="text-xs bg-green-100 text-green-700 px-2 py-1 rounded-full">Aman</span>
                             @endif
                         </td>
                         <td class="px-4 py-3 text-right">

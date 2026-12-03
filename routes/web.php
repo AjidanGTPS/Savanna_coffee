@@ -2,7 +2,6 @@
 
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\DashboardController;
-use App\Http\Controllers\KitchenController;
 use App\Http\Controllers\MenuController;
 use App\Http\Controllers\PesananController;
 use App\Http\Controllers\PembayaranController;
@@ -35,13 +34,6 @@ Route::get('/', function () {
         return redirect()->route('dashboard');
     }
     return redirect()->route('login');
-});
-
-// Kitchen Display — pelayan dan admin/kasir bisa melihat
-Route::middleware(['auth', 'role:admin,kasir,pelayan'])->prefix('kitchen')->name('kitchen.')->group(function () {
-    Route::get('/', [KitchenController::class, 'index'])->name('index');
-    Route::post('/pesanan/{pesanan}/status', [KitchenController::class, 'updateStatus'])->name('update-status');
-    Route::get('/poll', [KitchenController::class, 'poll'])->name('poll');
 });
 
 // Kasir

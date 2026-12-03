@@ -8,15 +8,14 @@
     {{-- Success banner --}}
     <div class="rounded-2xl p-6 text-center mb-5"
         style="background:linear-gradient(135deg,#064e3b,#065f46)">
-        <div class="text-5xl mb-3">✅</div>
         <h2 class="text-xl font-extrabold text-white">Pembayaran Berhasil!</h2>
         <p class="text-emerald-300 text-sm mt-1">{{ $pembayaran->nomor_faktur }}</p>
         <div class="mt-3 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold"
             style="background:rgba(255,255,255,0.15);color:#fff">
             @if($pembayaran->metode === 'tunai')
-            💵 Tunai
+            Tunai
             @else
-            📱 QRIS
+            QRIS
             @endif
             @if($pembayaran->nomor_referensi)
             · <span class="font-mono opacity-80">{{ $pembayaran->nomor_referensi }}</span>
@@ -97,7 +96,7 @@
     <div class="mt-4">
         <button onclick="window.print()"
             class="w-full py-3 rounded-xl font-semibold text-sm border-2 border-gray-200 text-gray-600 hover:bg-gray-50 transition flex items-center justify-center gap-2">
-            🖨 Cetak Struk
+            Cetak Struk
         </button>
     </div>
 
@@ -109,7 +108,6 @@
             {{-- Take Away --}}
             <a href="{{ route('kasir.meja') }}"
                 class="flex flex-col items-center gap-2 p-4 rounded-xl border-2 border-amber-200 bg-amber-50 hover:bg-amber-100 transition text-center group">
-                <span class="text-3xl group-hover:scale-110 transition-transform">🥡</span>
                 <span class="text-sm font-bold text-amber-700">Take Away</span>
                 <span class="text-xs text-amber-500">Selesai, kembali ke meja</span>
             </a>
@@ -119,7 +117,6 @@
                 @csrf
                 <button type="submit"
                     class="w-full flex flex-col items-center gap-2 p-4 rounded-xl border-2 border-indigo-200 bg-indigo-50 hover:bg-indigo-100 transition text-center group h-full">
-                    <span class="text-3xl group-hover:scale-110 transition-transform">➕</span>
                     <span class="text-sm font-bold text-indigo-700">Tambah Pesanan</span>
                     <span class="text-xs text-indigo-500">Buka sesi baru meja ini</span>
                 </button>

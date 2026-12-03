@@ -16,13 +16,13 @@
 
             <div class="flex gap-3">
                 <button onclick="window.print()" class="flex-1 bg-gray-800 hover:bg-gray-900 text-white py-2.5 rounded-lg font-semibold text-sm">
-                    🖨️ Cetak
+                    Cetak
                 </button>
                 <form method="POST" action="{{ route('manajer.tables.regenerate', $table) }}" class="flex-1">
                     @csrf
                     <button type="submit" onclick="return confirm('Generate ulang QR Code? Link lama tidak akan berfungsi.')"
                         class="w-full bg-red-100 hover:bg-red-200 text-red-700 py-2.5 rounded-lg font-semibold text-sm">
-                        🔄 Regenerate
+                        Regenerate
                     </button>
                 </form>
             </div>

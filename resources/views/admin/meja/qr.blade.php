@@ -20,7 +20,7 @@
             Buka Menu ↗
         </a>
         <button onclick="window.print()" class="w-full bg-gray-100 hover:bg-gray-200 text-gray-700 font-medium py-2 rounded-lg text-sm transition">
-            🖨 Cetak QR
+            Cetak QR
         </button>
     </div>
 </div>

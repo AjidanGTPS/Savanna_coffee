@@ -26,12 +26,12 @@
     <div class="max-w-2xl mx-auto px-4 pt-4 pb-0 flex items-center justify-between">
         <div>
             <p class="text-xs text-amber-400 font-semibold uppercase tracking-wider">SAVANA Coffee</p>
-            <h1 class="font-extrabold text-white text-lg leading-tight">☕ {{ $meja->nama }}</h1>
+            <h1 class="font-extrabold text-white text-lg leading-tight">{{ $meja->nama }}</h1>
         </div>
         <button onclick="bukaKeranjang()"
             class="relative flex items-center gap-2 text-white text-sm font-bold px-4 py-2.5 rounded-xl transition active:scale-95"
             style="background:linear-gradient(135deg,#d97706,#ea580c)">
-            🛒 Keranjang
+            Keranjang
             <span id="badge"
                 class="hidden absolute -top-2 -right-2 bg-white text-amber-700 text-xs rounded-full w-5 h-5 flex items-center justify-center font-bold shadow">0</span>
         </button>
@@ -188,7 +188,6 @@
 
             {{-- Kosong --}}
             <div id="k-kosong" class="text-center py-14 text-gray-400">
-                <div class="text-5xl mb-3">🛒</div>
                 <p class="font-semibold text-gray-500">Keranjang masih kosong</p>
                 <p class="text-sm mt-1">Pilih menu yang ingin dipesan</p>
             </div>
@@ -221,7 +220,6 @@
                     <button type="button" id="k-btn-qris" onclick="pilihMetodeKeranjang('qris')"
                         class="flex items-center gap-3 p-3.5 rounded-2xl border-2 transition select-none"
                         style="border-color:#6366f1;background:#eef2ff">
-                        <span class="text-2xl shrink-0">📱</span>
                         <div class="text-left">
                             <p class="text-sm font-extrabold text-indigo-700">QRIS</p>
                             <p class="text-[11px] text-indigo-400 mt-0.5">Bayar dari HP</p>
@@ -230,7 +228,6 @@
                     <button type="button" id="k-btn-tunai" onclick="pilihMetodeKeranjang('tunai')"
                         class="flex items-center gap-3 p-3.5 rounded-2xl border-2 transition select-none"
                         style="border-color:#e5e7eb;background:#f9fafb">
-                        <span class="text-2xl shrink-0">💵</span>
                         <div class="text-left">
                             <p class="text-sm font-extrabold text-gray-600">Tunai</p>
                             <p class="text-[11px] text-gray-400 mt-0.5">Bayar di kasir</p>
@@ -401,7 +398,7 @@ function tambahKeKeranjang() {
 
     simpanKeranjang();
     tutupProduk();
-    tampilToast('✅ ' + produkAktif.nama + ' ditambahkan ke keranjang');
+    tampilToast(produkAktif.nama + ' ditambahkan ke keranjang');
 }
 
 function bukaKeranjang() {

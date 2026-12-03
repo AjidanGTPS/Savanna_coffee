@@ -46,19 +46,15 @@
     <!-- Quick links -->
     <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
         <a href="{{ route('manajer.products.index') }}" class="bg-white rounded-xl border p-4 hover:shadow-md transition text-center">
-            <p class="text-3xl mb-2">🍽️</p>
             <p class="font-medium text-gray-700">Kelola Produk</p>
         </a>
         <a href="{{ route('manajer.tables.index') }}" class="bg-white rounded-xl border p-4 hover:shadow-md transition text-center">
-            <p class="text-3xl mb-2">🪑</p>
             <p class="font-medium text-gray-700">Kelola Meja</p>
         </a>
         <a href="{{ route('manajer.users.index') }}" class="bg-white rounded-xl border p-4 hover:shadow-md transition text-center">
-            <p class="text-3xl mb-2">👥</p>
             <p class="font-medium text-gray-700">Kelola Pengguna</p>
         </a>
         <a href="{{ route('reports.summary') }}" class="bg-white rounded-xl border p-4 hover:shadow-md transition text-center">
-            <p class="text-3xl mb-2">📊</p>
             <p class="font-medium text-gray-700">Laporan</p>
         </a>
     </div>

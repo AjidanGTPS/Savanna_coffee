@@ -19,7 +19,7 @@
 
     @if($lowStockMaterials->count() > 0)
         <div class="bg-red-50 border border-red-200 rounded-xl p-4 mb-6">
-            <h3 class="font-semibold text-red-700 mb-3">⚠️ Bahan Baku Hampir Habis</h3>
+            <h3 class="font-semibold text-red-700 mb-3">Bahan Baku Hampir Habis</h3>
             <div class="space-y-2">
                 @foreach($lowStockMaterials as $material)
                     <div class="flex items-center justify-between bg-white rounded-lg px-3 py-2">

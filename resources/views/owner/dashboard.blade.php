@@ -23,19 +23,15 @@
     <!-- Quick nav -->
     <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6">
         <a href="{{ route('reports.summary') }}" class="bg-white rounded-xl border p-4 hover:shadow-md transition text-center">
-            <p class="text-3xl mb-2">📊</p>
             <p class="font-medium text-gray-700">Ringkasan</p>
         </a>
         <a href="{{ route('reports.income') }}" class="bg-white rounded-xl border p-4 hover:shadow-md transition text-center">
-            <p class="text-3xl mb-2">💰</p>
             <p class="font-medium text-gray-700">Pemasukan</p>
         </a>
         <a href="{{ route('reports.expenses') }}" class="bg-white rounded-xl border p-4 hover:shadow-md transition text-center">
-            <p class="text-3xl mb-2">📉</p>
             <p class="font-medium text-gray-700">Pengeluaran</p>
         </a>
         <a href="{{ route('reports.purchases') }}" class="bg-white rounded-xl border p-4 hover:shadow-md transition text-center">
-            <p class="text-3xl mb-2">🛍️</p>
             <p class="font-medium text-gray-700">Pembelian Bahan</p>
         </a>
     </div>

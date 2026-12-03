@@ -35,11 +35,10 @@
             <div>
                 <label class="block font-medium text-gray-700 mb-2">Metode Pembayaran</label>
                 <div class="grid grid-cols-3 gap-3">
-                    @foreach(['tunai' => ['label' => 'Tunai', 'icon' => '💵'], 'kartu' => ['label' => 'Kartu', 'icon' => '💳'], 'ewallet' => ['label' => 'E-Wallet', 'icon' => '📱']] as $value => $info)
+                    @foreach(['tunai' => ['label' => 'Tunai'], 'kartu' => ['label' => 'Kartu'], 'ewallet' => ['label' => 'E-Wallet']] as $value => $info)
                         <label class="cursor-pointer">
                             <input type="radio" name="payment_method" value="{{ $value }}" class="sr-only payment-method-radio" {{ old('payment_method') === $value ? 'checked' : '' }}>
                             <div class="border-2 rounded-xl p-3 text-center transition payment-method-card hover:border-amber-400">
-                                <p class="text-2xl">{{ $info['icon'] }}</p>
                                 <p class="text-sm font-medium mt-1">{{ $info['label'] }}</p>
                             </div>
                         </label>
@@ -84,7 +83,7 @@
             </div>
 
             <button type="submit" class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3 rounded-xl text-lg transition">
-                ✅ Proses Pembayaran — Rp {{ number_format($order->total) }}
+                Proses Pembayaran — Rp {{ number_format($order->total) }}
             </button>
         </form>
     </div>

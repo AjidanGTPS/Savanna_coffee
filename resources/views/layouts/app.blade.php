@@ -142,14 +142,6 @@
         </a>
         @endif
 
-        @if(auth()->user()->hasRole(['admin','kasir','pelayan']))
-        <a href="{{ route('kitchen.index') }}"
-            class="nav-link {{ request()->is('kitchen*') ? 'active' : '' }}"
-            data-tooltip="Kitchen Display" onclick="closeSidebarMobile()">
-            <span class="nav-icon shrink-0">👨‍🍳</span>
-            <span class="nav-label">Kitchen Display</span>
-        </a>
-        @endif
 
         @if(auth()->user()->hasRole(['admin','kasir']))
         <a href="{{ route('kasir.riwayat') }}"

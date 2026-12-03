@@ -18,8 +18,8 @@ class SavannaSeeder extends Seeder
             ['nama' => 'Admin Savana',   'email' => 'admin@savana.test',   'kata_sandi' => Hash::make('password'), 'peran' => 'admin',   'aktif' => 1, 'dibuat_pada' => $now, 'diperbarui_pada' => $now],
             ['nama' => 'Kasir 1',        'email' => 'kasir@savana.test',   'kata_sandi' => Hash::make('password'), 'peran' => 'kasir',   'aktif' => 1, 'dibuat_pada' => $now, 'diperbarui_pada' => $now],
             ['nama' => 'Pelayan 1',      'email' => 'pelayan@savana.test', 'kata_sandi' => Hash::make('password'), 'peran' => 'pelayan', 'aktif' => 1, 'dibuat_pada' => $now, 'diperbarui_pada' => $now],
-            ['nama' => 'Barista 1',      'email' => 'barista@savana.test', 'kata_sandi' => Hash::make('password'), 'peran' => 'barista', 'aktif' => 1, 'dibuat_pada' => $now, 'diperbarui_pada' => $now],
-            ['nama' => 'Dapur 1',        'email' => 'dapur@savana.test',   'kata_sandi' => Hash::make('password'), 'peran' => 'dapur',   'aktif' => 1, 'dibuat_pada' => $now, 'diperbarui_pada' => $now],
+            ['nama' => 'Manajer 1',      'email' => 'manajer@savana.test', 'kata_sandi' => Hash::make('password'), 'peran' => 'manajer', 'aktif' => 1, 'dibuat_pada' => $now, 'diperbarui_pada' => $now],
+            ['nama' => 'Owner 1',        'email' => 'owner@savana.test',   'kata_sandi' => Hash::make('password'), 'peran' => 'owner',   'aktif' => 1, 'dibuat_pada' => $now, 'diperbarui_pada' => $now],
         ]);
 
         // ── Meja ─────────────────────────────────────────────────
